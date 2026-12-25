@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>The Kind Oven | Millet brownies &amp; cookies, no maida, no refined sugar</title>
-<meta name="description" content="Guilt-free indulgence. Millet brownies, cookies and cake made with couverture chocolate. No maida, no refined sugar, 100% eggless. Order on WhatsApp.">
-<meta name="theme-color" content="#fdfbf7">
+<title>The Kind Oven | Millet brownies, cookies &amp; cake, no maida, no refined sugar</title>
+<meta name="description" content="Christmas and New Year treats: millet brownies, cookies and cake. No maida, no refined sugar, 100% eggless. Order on WhatsApp for delivery or pickup in Thane.">
+<meta name="theme-color" content="#17503f">
 <link rel="canonical" href="https://thekindoven.in/">
 <link rel="icon" type="image/png" href="/img/favicon.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Kind Oven">
 <meta property="og:url" content="https://thekindoven.in/">
-<meta property="og:title" content="The Kind Oven Menu">
-<meta property="og:description" content="Millet brownies, cookies and cake made with couverture chocolate. No maida, no refined sugar, 100% eggless.">
-<meta property="og:image" content="https://thekindoven.in/img/og-menu.jpg">
+<meta property="og:title" content="The Kind Oven Christmas &amp; New Year Treats">
+<meta property="og:description" content="Millet brownies, cookies and cake. No maida, no refined sugar, 100% eggless. Order on WhatsApp.">
+<meta property="og:image" content="https://thekindoven.in/img/og-treats.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -22,84 +22,138 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap">
 <style>
-/* Layout: compact phone-first column on warm ivory; festive colour-blocked panels (blush story, pine menu, champagne promise, cranberry order). */
+/* Layout: food-app style menu. Items with ADD / − qty + controls, one checkout at the bottom, sticky cart bar. */
 :root{
   --bg:#fdfbf7;
   --card:#ffffff;
   --ink:#4a2a20;
   --muted:#7d5e52;
   --line:#eadfd6;
-  --blush:#fae8e6;
+  --cranberry:#9c1f33;
   --mint:#e6f0ea;
+  --blush:#fae8e6;
   --champagne:#f8efd9;
+  --emerald:#17503f;
+  --on-dark:#fff8f0;
   --gold:#a8741a;
   --gold-bright:#edbd5c;
-  --cranberry:#9c1f33;
-  --on-dark:#fff8f0;
-  --emerald:#17503f;
+  --veg:#2e8b57;
   color-scheme:light;
   --display:"Young Serif",Georgia,"Times New Roman",serif;
   --body:"Nunito Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
-h1,h2,h3,h4{font-family:var(--display);font-weight:400;margin:0;text-wrap:balance}
+[hidden]{display:none!important}
+h1,h2,h3{font-family:var(--display);font-weight:400;margin:0;text-wrap:balance}
 p{margin:0}
-a{-webkit-tap-highlight-color:transparent}
-.page{max-width:600px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-top:max(16px,env(safe-area-inset-top,0px));padding-bottom:max(28px,env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:20px}
-.panel{border-radius:22px;padding:22px 18px;display:flex;flex-direction:column;gap:14px}
-
-/* seasonal banner */
-.banner{display:flex;align-items:center;gap:12px;background:var(--emerald);color:var(--on-dark);text-decoration:none;border-radius:16px;padding:40px 14px 12px;position:relative;overflow:hidden;box-shadow:0 8px 20px rgba(23,80,63,.18)}
-/* string lights; ::after is the glow on alternate bulbs */
-.banner::before,.banner::after{content:"";position:absolute;left:0;right:0;top:0;height:38px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='38' viewBox='0 0 120 38'%3E%3Cpath d='M0 5Q30 23 60 5Q90 23 120 5' fill='none' stroke='%230f3a2d' stroke-width='2.5'/%3E%3Cg transform='translate(12 11) rotate(8)'%3E%3Crect x='-2' y='-2' width='4' height='4' rx='1' fill='%23c9a45c'/%3E%3Cpath d='M0 2c4 2 4.5 7 0 11-4.5-4-4-9 0-11z' fill='%23e0475a'/%3E%3C/g%3E%3Cg transform='translate(30 15) rotate(0)'%3E%3Crect x='-2' y='-2' width='4' height='4' rx='1' fill='%23c9a45c'/%3E%3Cpath d='M0 2c4 2 4.5 7 0 11-4.5-4-4-9 0-11z' fill='%23f6c65b'/%3E%3C/g%3E%3Cg transform='translate(48 11) rotate(-8)'%3E%3Crect x='-2' y='-2' width='4' height='4' rx='1' fill='%23c9a45c'/%3E%3Cpath d='M0 2c4 2 4.5 7 0 11-4.5-4-4-9 0-11z' fill='%23fff3dc'/%3E%3C/g%3E%3Cg transform='translate(72 11) rotate(8)'%3E%3Crect x='-2' y='-2' width='4' height='4' rx='1' fill='%23c9a45c'/%3E%3Cpath d='M0 2c4 2 4.5 7 0 11-4.5-4-4-9 0-11z' fill='%23f6c65b'/%3E%3C/g%3E%3Cg transform='translate(90 15) rotate(0)'%3E%3Crect x='-2' y='-2' width='4' height='4' rx='1' fill='%23c9a45c'/%3E%3Cpath d='M0 2c4 2 4.5 7 0 11-4.5-4-4-9 0-11z' fill='%23e0475a'/%3E%3C/g%3E%3Cg transform='translate(108 11) rotate(-8)'%3E%3Crect x='-2' y='-2' width='4' height='4' rx='1' fill='%23c9a45c'/%3E%3Cpath d='M0 2c4 2 4.5 7 0 11-4.5-4-4-9 0-11z' fill='%238fd0ae'/%3E%3C/g%3E%3C/svg%3E") repeat-x center top / 120px 38px}
-.banner::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='38' viewBox='0 0 120 38'%3E%3Ccircle cx='12' cy='18' r='9' fill='%23e0475a' fill-opacity='.35'/%3E%3Ccircle cx='48' cy='18' r='9' fill='%23fff3dc' fill-opacity='.35'/%3E%3Ccircle cx='90' cy='22' r='9' fill='%23e0475a' fill-opacity='.35'/%3E%3C/svg%3E")}
-@media (prefers-reduced-motion:no-preference){.banner::after{animation:twinkle 1.8s ease-in-out infinite alternate}}
-@keyframes twinkle{from{opacity:.15}to{opacity:1}}
-.banner svg{flex:none}
-.banner span{flex:1;min-width:0;line-height:1.35;font-size:.92rem}
-.banner b{display:block;font-size:1rem}
-.banner i{font-style:normal;font-weight:800;color:var(--gold-bright);white-space:nowrap}
+button,a{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.page{max-width:600px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-top:max(14px,env(safe-area-inset-top,0px));padding-bottom:110px;display:flex;flex-direction:column;gap:16px}
 
 /* hero */
-.hero{display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px}
-.logo{width:120px;height:auto}
-.hero h1{font-size:clamp(2rem,9vw,2.6rem);line-height:1.05}
-.hero h1 em{font-style:normal;color:var(--cranberry)}
-.hero .lede{max-width:30ch;color:var(--muted);font-size:1.02rem}
-.points{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:4px 0;padding:0;list-style:none}
-.points li{display:inline-flex;align-items:center;gap:6px;background:var(--mint);border-radius:999px;padding:6px 12px 6px 9px;font-weight:700;font-size:.82rem;line-height:1.2}
-.points svg{color:var(--emerald);flex:none}
+.hero{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;background:var(--emerald) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56'%3E%3Cpath d='M28 18v20M19.3 23l17.4 10M36.7 23l-17.4 10' stroke='%23fff' stroke-opacity='.07' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");border-radius:20px;padding:46px 18px 20px;color:var(--on-dark);overflow:hidden;box-shadow:0 12px 30px rgba(23,80,63,.18)}
+/* string lights; ::after is the glow on alternate bulbs */
+.hero::before,.hero::after{content:"";position:absolute;left:0;right:0;top:0;height:38px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='38' viewBox='0 0 120 38'%3E%3Cpath d='M0 5Q30 23 60 5Q90 23 120 5' fill='none' stroke='%230f3a2d' stroke-width='2.5'/%3E%3Cg transform='translate(12 11) rotate(8)'%3E%3Crect x='-2' y='-2' width='4' height='4' rx='1' fill='%23c9a45c'/%3E%3Cpath d='M0 2c4 2 4.5 7 0 11-4.5-4-4-9 0-11z' fill='%23e0475a'/%3E%3C/g%3E%3Cg transform='translate(30 15) rotate(0)'%3E%3Crect x='-2' y='-2' width='4' height='4' rx='1' fill='%23c9a45c'/%3E%3Cpath d='M0 2c4 2 4.5 7 0 11-4.5-4-4-9 0-11z' fill='%23f6c65b'/%3E%3C/g%3E%3Cg transform='translate(48 11) rotate(-8)'%3E%3Crect x='-2' y='-2' width='4' height='4' rx='1' fill='%23c9a45c'/%3E%3Cpath d='M0 2c4 2 4.5 7 0 11-4.5-4-4-9 0-11z' fill='%23fff3dc'/%3E%3C/g%3E%3Cg transform='translate(72 11) rotate(8)'%3E%3Crect x='-2' y='-2' width='4' height='4' rx='1' fill='%23c9a45c'/%3E%3Cpath d='M0 2c4 2 4.5 7 0 11-4.5-4-4-9 0-11z' fill='%23f6c65b'/%3E%3C/g%3E%3Cg transform='translate(90 15) rotate(0)'%3E%3Crect x='-2' y='-2' width='4' height='4' rx='1' fill='%23c9a45c'/%3E%3Cpath d='M0 2c4 2 4.5 7 0 11-4.5-4-4-9 0-11z' fill='%23e0475a'/%3E%3C/g%3E%3Cg transform='translate(108 11) rotate(-8)'%3E%3Crect x='-2' y='-2' width='4' height='4' rx='1' fill='%23c9a45c'/%3E%3Cpath d='M0 2c4 2 4.5 7 0 11-4.5-4-4-9 0-11z' fill='%238fd0ae'/%3E%3C/g%3E%3C/svg%3E") repeat-x center top / 120px 38px}
+.hero::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='38' viewBox='0 0 120 38'%3E%3Ccircle cx='12' cy='18' r='9' fill='%23e0475a' fill-opacity='.35'/%3E%3Ccircle cx='48' cy='18' r='9' fill='%23fff3dc' fill-opacity='.35'/%3E%3Ccircle cx='90' cy='22' r='9' fill='%23e0475a' fill-opacity='.35'/%3E%3C/svg%3E")}
+.hero>*{position:relative}
+/* snow: edges only, so no specks behind the text; one 160px tile, drifting down by exactly one tile so the loop is seamless */
+.hero>.snow{position:absolute;inset:-160px 0 0;pointer-events:none;opacity:.5;-webkit-mask-image:linear-gradient(90deg,#000,transparent 14%,transparent 86%,#000);mask-image:linear-gradient(90deg,#000,transparent 14%,transparent 86%,#000);background:radial-gradient(circle at 14px 30px,#fff 1.6px,transparent 2.2px),radial-gradient(circle at 34px 100px,#fff 1.2px,transparent 1.8px);background-size:50% 160px}
+.logo{width:96px;height:auto;filter:drop-shadow(0 4px 10px rgba(0,0,0,.25))}
+.hero h1{font-size:clamp(1.65rem,7.2vw,2.1rem);line-height:1.1}
+.hero h1 em{font-style:normal;color:var(--gold-bright)}
+.hero .lede{color:rgba(255,251,246,.88);font-size:.95rem;max-width:32ch}
+.trims{display:flex;justify-content:center;align-items:flex-end;gap:12px}
+.trims svg{display:block}
+@media (prefers-reduced-motion:no-preference){.snow{animation:snow 14s linear infinite}.hero::after{animation:twinkle 1.8s ease-in-out infinite alternate}.sway{transform-origin:12px 0;animation:sway 2.4s ease-in-out infinite alternate}}
+@keyframes snow{to{transform:translateY(160px)}}
+@keyframes twinkle{from{opacity:.15}to{opacity:1}}
+@keyframes sway{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
+.points{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:4px 0 0;padding:0;list-style:none}
+.points li{display:inline-flex;align-items:center;gap:6px;background:rgba(255,248,240,.1);border-radius:999px;padding:5px 11px 5px 8px;font-weight:700;font-size:.8rem;line-height:1.2}
+.points svg{color:var(--gold-bright);flex:none}
+
+/* menu sections */
+.sec{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.sec-head{display:flex;align-items:center;gap:12px;padding:12px 14px;background:var(--sec-bg);color:var(--on-dark)}
+.sec-head img{width:48px;height:48px;border-radius:10px;object-fit:cover;flex:none}
+.sec-head div{min-width:0}
+.sec-head h2{font-size:1.18rem;line-height:1.15}
+.sec-head h2::after{content:"";display:block;width:26px;height:2px;border-radius:3px;margin-top:3px;background:var(--gold-bright)}
+.sec-head p{font-size:.8rem;opacity:.9;font-weight:600}
+.items{padding:0 14px}
+.kind{font-size:1.02rem;color:var(--emerald);padding:12px 14px 0}
+.items + .kind{border-top:1px solid var(--line)}
+.item{display:flex;align-items:center;gap:10px;padding-block:11px;border-top:1px dashed var(--line)}
+.items .item:first-child,.lines .item:first-child{border-top:0}
+.item .txt{flex:1;min-width:0}
+.item b{display:flex;align-items:center;gap:7px;font-size:.95rem;line-height:1.3}
+.item small{display:block;font-size:.78rem;color:var(--muted);line-height:1.4;margin-top:1px}
+.item .cost{display:block;font-weight:800;font-size:.92rem;margin-top:1px;font-variant-numeric:tabular-nums}
+.item .cost i{font-style:normal;font-weight:600;font-size:.8rem;color:var(--muted)}
+.item summary{display:inline-block;list-style:none;cursor:pointer;padding:5px 0;font-size:.8rem;line-height:1.4;color:var(--muted)}
+.item summary::-webkit-details-marker{display:none}
+.item summary u{font-weight:700;color:var(--emerald);text-underline-offset:3px;white-space:nowrap}
+.item summary u::after{content:" +"}
+.item [open] summary u::after{content:" \2212"}
+.item details p{font-size:.82rem;line-height:1.5;color:var(--muted);padding-bottom:4px}
+.veg{width:12px;height:12px;border:1.5px solid var(--veg);border-radius:2px;display:inline-grid;place-items:center;flex:none}
+.veg::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--veg)}
+
+/* add / stepper: 40px tall for comfortable thumb taps */
+.add{font:inherit;font-weight:800;font-size:.85rem;letter-spacing:.04em;color:var(--emerald);background:var(--card);border:1.5px solid var(--line);border-radius:10px;width:92px;height:40px;cursor:pointer;box-shadow:0 2px 6px rgba(23,80,63,.08);flex:none}
+.step{display:flex;align-items:center;justify-content:space-between;width:92px;height:40px;border-radius:10px;background:var(--emerald);color:var(--on-dark);flex:none;overflow:hidden}
+.step button{font:inherit;font-size:1.2rem;font-weight:800;color:inherit;background:none;border:0;width:34px;height:100%;cursor:pointer;padding:0}
+.step output{font-weight:800;font-variant-numeric:tabular-nums}
+
+/* checkout */
+.checkout{background:var(--mint);border-radius:18px;padding:18px 14px;display:flex;flex-direction:column;gap:14px;scroll-margin-top:12px}
+.checkout h2{font-size:1.25rem}
+.lines{background:var(--card);border-radius:14px;padding:2px 12px}
+.lines .item b{font-size:.88rem;font-weight:700}
+.price{font-weight:800;font-variant-numeric:tabular-nums;min-width:58px;text-align:right;flex:none;font-size:.92rem}
+.empty{padding:16px 0;text-align:center;color:var(--muted);font-size:.9rem}
+.grand{display:flex;justify-content:space-between;align-items:baseline;padding:8px 4px 0;border-top:1.5px dashed rgba(23,80,63,.25)}
+.grand span{font-weight:800}
+.grand b{font-family:var(--display);font-weight:400;font-size:1.35rem;font-variant-numeric:tabular-nums}
+.note{font-size:.84rem;color:var(--muted)}
+.lbl{font-weight:800;font-size:.9rem}
+.opt{font-weight:600;color:var(--muted)}
+.chips{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.chip{font:inherit;font-size:.86rem;font-weight:700;line-height:1.25;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:10px 10px;min-height:48px;cursor:pointer}
+.chip small{display:block;font-weight:600;font-size:.74rem;opacity:.8}
+.chip[aria-pressed="true"]{background:var(--emerald);color:var(--on-dark);border-color:var(--emerald)}
+.field{display:flex;flex-direction:column;gap:5px}
+/* 16px inputs stop iOS Safari from zooming in on focus */
+.field input,.field textarea,.field select{font:inherit;font-size:16px;color:var(--ink);background-color:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:11px 12px;width:100%;min-height:46px}
+.field textarea{resize:vertical}
+.field ::placeholder{color:var(--muted);opacity:1}
+.field select{appearance:none;-webkit-appearance:none;padding-right:34px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2317503f' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center}
+.wa{display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;background:var(--emerald);color:#fff;font-weight:800;font-size:1.02rem;border-radius:12px;padding:14px 18px;min-height:50px;transition:background .15s}
+.wa.not-ready{background:#4a7566}
+.missing{font-size:.84rem;color:var(--muted);font-weight:700;text-align:center}
+.missing.show{color:var(--cranberry)}
+.missing:empty{display:none}
+.req{color:var(--cranberry);font-weight:800}
+.err{font-size:.8rem;font-weight:700;color:var(--cranberry);display:none}
+.field.invalid .err{display:block}
+.field.invalid input,.field.invalid select{border-color:var(--cranberry);background-color:#fff7f8}
+.lines.invalid{outline:2px solid var(--cranberry);outline-offset:2px}
+.field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:var(--emerald);box-shadow:0 0 0 3px rgba(23,80,63,.15)}
+
+.info{border:1.5px solid var(--line);border-radius:22px;padding:22px 18px;display:flex;flex-direction:column;gap:10px}
+.info h2{font-size:1.35rem}
+.info ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;font-size:.88rem}
+
+
+/* photos, story, promise, storage, contact */
+.panel{border-radius:22px;padding:22px 18px;display:flex;flex-direction:column;gap:14px}
 .strip{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;width:100%}
 .strip img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:14px}
-
-/* story */
 .story{background:var(--blush)}
 .story h2{font-size:1.35rem}
 .story p{font-size:.95rem;line-height:1.7}
-
-/* menu */
-.menu{background:var(--emerald);gap:16px}
-.menu h2{font-size:1.5rem;color:var(--on-dark)}
-.cat{background:var(--card);border-radius:18px;padding:16px 16px 6px;display:flex;flex-direction:column}
-.cat-head{display:flex;align-items:center;gap:12px;padding-bottom:12px;border-bottom:1.5px solid var(--line)}
-.cat-head img{width:52px;height:52px;object-fit:cover;border-radius:50%;flex:none}
-.cat-head div{min-width:0}
-.cat-head h3{font-size:1.3rem;line-height:1.1}
-.pack{font-size:.82rem;font-weight:700;color:var(--muted)}
-.item{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding-block:12px;border-top:1.5px dashed var(--line)}
-.cat-head + .item,.kind + .item{border-top:0}
-.kind{font-size:1.05rem;color:var(--emerald);padding-top:14px}
-.ingr b{color:var(--ink)}
-.item h4{font-family:var(--body);font-size:1rem;font-weight:800;line-height:1.35}
-.price{font-family:var(--display);font-size:1.1rem;font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--cranberry)}
-.ingr{grid-column:1/-1;font-size:.86rem;color:var(--muted);line-height:1.5}
-.ps{font-size:.86rem;color:var(--muted);background:var(--card);border-radius:14px;padding:12px 14px;line-height:1.5}
-.ps b{color:var(--ink)}
-
-/* promise */
 .promise{background:var(--champagne)}
 .promise h2{font-size:1.35rem}
 .promises{display:grid;grid-template-columns:1fr 1fr;gap:18px 16px}
@@ -107,35 +161,38 @@ a{-webkit-tap-highlight-color:transparent}
 .pr svg{flex:none;color:var(--emerald);margin-top:3px}
 .pr p{font-size:.88rem;line-height:1.5;color:var(--muted);min-width:0}
 .pr b{display:block;color:var(--ink);font-size:.95rem}
-
-/* care */
 .care{border:1.5px solid var(--line);gap:12px}
 .care h2{font-size:1.35rem}
 .care ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px;font-size:.92rem}
 .care li{display:flex;gap:10px;align-items:flex-start}
 .care li svg{flex:none;color:var(--gold);margin-top:4px}
-
-/* order */
-.order{background:radial-gradient(circle at 24px 30px,rgba(255,255,255,.35) 1.6px,transparent 2.2px),radial-gradient(circle at 96px 12px,rgba(255,255,255,.3) 1.1px,transparent 1.7px),radial-gradient(circle at 134px 84px,rgba(255,255,255,.35) 1.8px,transparent 2.4px),radial-gradient(circle at 62px 104px,rgba(255,255,255,.3) 1.2px,transparent 1.8px) 0 0/160px 120px var(--cranberry);color:var(--on-dark);align-items:center;text-align:center;gap:14px;padding:28px 18px}
+.order{background:var(--cranberry);color:var(--on-dark);align-items:center;text-align:center;gap:14px;padding:28px 18px}
 .order h2{font-size:1.6rem}
 .order p{color:#f3ded9;font-size:.92rem;max-width:34ch}
-.cta{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--gold-bright);color:#3a2119;font-weight:800;font-size:1.02rem;text-decoration:none;padding:14px 28px;border-radius:999px;min-height:48px;width:100%;max-width:300px}
 .contact{display:flex;flex-direction:column;align-items:center;gap:8px;font-size:.92rem}
 .contact a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;gap:8px;min-height:40px}
-.contact strong{font-family:var(--display);font-weight:400;font-size:1.1rem;border-bottom:1px dashed rgba(255,245,239,.4)}
+.contact strong{white-space:nowrap;font-family:var(--display);font-weight:400;font-size:1.1rem;border-bottom:1px dashed rgba(255,245,239,.4)}
 .order .order-ps{font-size:.88rem;max-width:34ch;padding-top:14px;border-top:1px dashed rgba(255,245,239,.3)}
 .order-ps b{color:var(--gold-bright)}
 .foot{text-align:center;font-size:.8rem;color:var(--muted)}
-:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-.order :focus-visible{outline-color:var(--gold-bright)}
 @media (max-width:420px){.promises{grid-template-columns:1fr;gap:14px}}
-@media (min-width:480px){.contact{flex-direction:row;gap:4px 22px}}
+/* very small phones: item name gets its own line in the cart */
+@media (max-width:350px){.lines .item{flex-wrap:wrap}.lines .txt{flex-basis:100%}.lines .price{margin-left:auto}}
+
+/* cart bar */
+.bar{position:fixed;left:0;right:0;bottom:0;padding-bottom:calc(10px + env(safe-area-inset-bottom,0px));padding-top:10px;padding-left:max(12px,env(safe-area-inset-left,0px));padding-right:max(12px,env(safe-area-inset-right,0px));z-index:5;pointer-events:none}
+.bar-in{pointer-events:auto;max-width:576px;margin:0 auto;display:flex;align-items:center;gap:12px;background:var(--cranberry);color:var(--on-dark);border-radius:14px;padding:10px 12px 10px 16px;box-shadow:0 10px 30px rgba(23,80,63,.3)}
+.bar .tot{flex:1;min-width:0;line-height:1.25}
+.bar .tot b{font-size:.98rem}
+.bar .tot span{display:block;font-size:.8rem;opacity:.85}
+.bar a{color:var(--cranberry);background:var(--on-dark);border-radius:10px;padding:10px 14px;font-weight:800;text-decoration:none;white-space:nowrap;display:inline-flex;align-items:center;gap:6px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.order :focus-visible,.bar :focus-visible{outline-color:var(--gold-bright)}
 </style>
 </head>
 <body>
 
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
     <symbol id="i-wheat" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M24 44V10"/><path d="M24 18c-6 0-9-4-9-8 6 0 9 4 9 8zM24 18c6 0 9-4 9-8-6 0-9 4-9 8zM24 28c-6 0-9-4-9-8 6 0 9 4 9 8zM24 28c6 0 9-4 9-8-6 0-9 4-9 8zM24 38c-6 0-9-4-9-8 6 0 9 4 9 8zM24 38c6 0 9-4 9-8-6 0-9 4-9 8z"/></g></symbol>
     <symbol id="i-egg" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M24 6c-8 0-13 13-13 21a13 13 0 0 0 26 0c0-8-5-21-13-21z"/><path d="M9 39 39 9"/></g></symbol>
     <symbol id="i-leaf" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M10 38C10 18 22 8 40 8c0 18-10 30-30 30z"/><path d="M10 38 28 20"/></g></symbol>
@@ -145,88 +202,76 @@ a{-webkit-tap-highlight-color:transparent}
     <symbol id="i-jar" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"><rect x="12" y="6" width="24" height="7" rx="2"/><path d="M14 13h20v25a4 4 0 0 1-4 4H18a4 4 0 0 1-4-4z"/></g></symbol>
     <symbol id="i-fridge" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><rect x="11" y="5" width="26" height="38" rx="3"/><path d="M11 19h26M16 11v4M16 24v6"/></g></symbol>
     <symbol id="i-spark" viewBox="0 0 48 48"><path d="M24 4l4 16 16 4-16 4-4 16-4-16-16-4 16-4z" fill="currentColor"/></symbol>
-    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></symbol>
-    <symbol id="i-tree" viewBox="0 0 24 28"><path d="M12 4l5.5 7H15l4.5 6H16l5 6.5H3L8 17H4.5L9 11H6.5z" fill="#5fae86"/><path d="M10.5 23.5h3V27h-3z" fill="#a8683a"/><path d="M12 .5l1.2 2.5 2.8.4-2 1.9.5 2.7L12 6.7 9.5 8l.5-2.7-2-1.9 2.8-.4z" fill="#f6c65b"/><g fill="#e0475a"><circle cx="10.5" cy="13" r="1.2"/><circle cx="8" cy="20.5" r="1.3"/><circle cx="15.5" cy="20" r="1.3"/></g></symbol>
-  </defs>
-</svg>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></symbol>
+</defs></svg>
 
 <main class="page">
-
-  <a class="banner" href="/festive/">
-    <svg width="26" height="30" aria-hidden="true"><use href="#i-tree"/></svg>
-    <span><b>Christmas &amp; New Year boxes</b>Brownies, cookies and cake to gift or share.</span>
-    <i>Order &rarr;</i>
-  </a>
-
   <header class="hero">
+    <div class="snow" aria-hidden="true"></div>
     <img class="logo" src="/img/logo.webp" width="240" height="182" alt="The Kind Oven">
-    <h1>Guilt-free <em>indulgence</em></h1>
-    <p class="lede">Skip the maida and refined sugar, not the sweets.</p>
+    <h1>Christmas &amp; New&nbsp;Year treats, <em>baked kind</em></h1>
+    <p class="lede">Started in my own kitchen, when I had to give up maida.</p>
     <ul class="points">
       <li><svg width="16" height="16" aria-hidden="true"><use href="#i-oven"/></svg>Baked fresh to order</li>
       <li><svg width="16" height="16" aria-hidden="true"><use href="#i-egg"/></svg>100% eggless</li>
       <li><svg width="16" height="16" aria-hidden="true"><use href="#i-wheat"/></svg>No maida, no refined sugar</li>
       <li><svg width="16" height="16" aria-hidden="true"><use href="#i-drop"/></svg>No palm oil</li>
     </ul>
-    <div class="strip">
-      <img src="/img/cookies.webp" width="480" height="480" alt="New York style choco chip cookies">
-      <img src="/img/boxes.webp" width="480" height="480" alt="The Kind Oven window gift boxes">
-      <img src="/img/brownie-stack.webp" width="480" height="600" alt="A stack of fudgy choco chip millet brownies">
-    </div>
+    <div class="trims" aria-hidden="true"><svg width="20" height="24" viewBox="0 0 24 28"><g class="sway"><path d="M12 0v6" stroke="#f2d08a" stroke-width="1.4"/><rect x="9.5" y="5" width="5" height="4" rx="1" fill="#e3b454"/><circle cx="12" cy="17" r="9" fill="#e0475a"/><path d="M3.6 15q8.4 5 16.8 0" fill="none" stroke="#fff3dc" stroke-width="1.6"/></g></svg><svg width="30" height="35" viewBox="0 0 24 28"><path d="M12 4l5.5 7H15l4.5 6H16l5 6.5H3L8 17H4.5L9 11H6.5z" fill="#5fae86"/><path d="M10.5 23.5h3V27h-3z" fill="#a8683a"/><path d="M12 .5l1.2 2.5 2.8.4-2 1.9.5 2.7L12 6.7 9.5 8l.5-2.7-2-1.9 2.8-.4z" fill="#f6c65b"/><g fill="#e0475a"><circle cx="10.5" cy="13" r="1.2"/><circle cx="8" cy="20.5" r="1.3"/><circle cx="15.5" cy="20" r="1.3"/></g></svg><svg width="20" height="24" viewBox="0 0 24 28"><g class="sway"><path d="M12 0v6" stroke="#f2d08a" stroke-width="1.4"/><rect x="9.5" y="5" width="5" height="4" rx="1" fill="#e3b454"/><circle cx="12" cy="17" r="9" fill="#f6c65b"/><path d="M3.6 15q8.4 5 16.8 0" fill="none" stroke="#fff3dc" stroke-width="1.6"/></g></svg></div>
   </header>
 
-  <section class="panel story" aria-labelledby="story-h">
-    <h2 id="story-h">Our story</h2>
-    <p>A year ago, I was told to go off maida for health reasons. Giving up my favourite treats was hard, but finding good replacements was even harder. The gluten-free desserts in the market didn&rsquo;t taste good, and I was never sure what went into them or how fresh they really were.</p>
-    <p>So I started baking my own with jowar, ragi, besan, oats, buckwheat and almond flour, sweetened with jaggery and khand, and made with couverture chocolate. What began in my kitchen for my own health became The Kind Oven: treats I&rsquo;m happy to eat myself and proud to share with your family.</p>
+  <div class="strip">
+    <img src="/img/cookies.webp" width="480" height="480" alt="New York style choco chip cookies">
+    <img src="/img/boxes.webp" width="480" height="480" alt="Walnut brownies packed by The Kind Oven">
+    <img src="/img/brownie-stack.webp" width="480" height="600" alt="A stack of fudgy choco chip millet brownies">
+  </div>
+
+  <section class="sec" id="menu" style="--sec-bg:var(--cranberry)" aria-labelledby="h-b">
+    <div class="sec-head"><img src="/img/brownie-box.webp" width="240" height="240" alt=""><div><h2 id="h-b">Brownies</h2><p>Pack of 4 &middot; made with butter</p></div></div>
+    <div class="items" id="list-b"></div>
   </section>
 
-  <section class="panel menu" aria-labelledby="menu-h">
-    <h2 id="menu-h">What&rsquo;s in the oven</h2>
-
-    <div class="cat">
-      <div class="cat-head">
-        <img src="/img/brownie-thumb.webp" width="160" height="160" alt="" loading="lazy">
-        <div><h3>Brownies</h3><p class="pack">Pack of 4 &middot; made with butter</p></div>
-      </div>
-      <div class="item"><h4>Walnut</h4><span class="price">₹600</span><p class="ingr"><b>Pack of 4, 110g each</b> &middot; Jowar, ragi, besan, jaggery, couverture chocolate, walnuts</p></div>
-      <div class="item"><h4>Choco-chip</h4><span class="price">₹650</span><p class="ingr"><b>Pack of 4, 115g each</b> &middot; Ragi, besan, oats, jaggery, couverture chocolate</p></div>
-      <div class="item"><h4>Buckwheat Dry Fruit</h4><span class="price">₹700</span><p class="ingr"><b>Pack of 4, 110g each</b> &middot; Buckwheat (kuttu atta), almond flour, jaggery, couverture chocolate, dry fruits</p></div>
-      <div class="item"><h4>Hazelnut</h4><span class="price">₹600</span><p class="ingr"><b>Pack of 4, 100g each</b> &middot; Millet-based, with hazelnuts</p></div>
-    </div>
-
-    <div class="cat">
-      <div class="cat-head">
-        <img src="/img/cookie-thumb.webp" width="160" height="160" alt="" loading="lazy">
-        <div><h3>Cookies</h3><p class="pack">Millet-based &middot; crunchy or New York style</p></div>
-      </div>
-      <h4 class="kind">Crunchy</h4>
-      <div class="item"><h4>Choco-chip</h4><span class="price">₹600</span><p class="ingr"><b>420g</b> &middot; Millet-based, with chocolate chips</p></div>
-      <div class="item"><h4>Butter</h4><span class="price">₹500</span><p class="ingr"><b>320g</b> &middot; Millet-based</p></div>
-      <h4 class="kind">New York style</h4>
-      <div class="item"><h4>Vanilla Choco Chip</h4><span class="price">₹500</span><p class="ingr"><b>300g</b> &middot; Jowar, ragi, besan, almond flour, khand, couverture chocolate</p></div>
-      <div class="item"><h4>Double Chocolate</h4><span class="price">₹500</span><p class="ingr"><b>300g</b> &middot; Jowar, ragi, besan, almond flour, khand, couverture chocolate, cocoa</p></div>
-      <div class="item"><h4>Chocolate Orange</h4><span class="price">₹500</span><p class="ingr"><b>300g</b> &middot; Jowar, ragi, besan, almond flour, khand, couverture chocolate, orange zest, candied orange</p></div>
-    </div>
-
-    <div class="cat">
-      <div class="cat-head">
-        <div><h3>Cakes</h3></div>
-      </div>
-      <div class="item"><h4>Millet Marble Cake</h4><span class="price">₹500</span><p class="ingr"><b>500g</b> &middot; Millet-based</p></div>
-    </div>
-
-    <p class="ps"><b>Why couverture?</b> It&rsquo;s real chocolate made with cocoa butter. Unlike compound chocolate, it has no vegetable oil.</p>
+  <section class="sec" style="--sec-bg:var(--emerald)" aria-labelledby="h-c">
+    <div class="sec-head"><img src="/img/cookie-packs.webp" width="240" height="240" alt="" loading="lazy"><div><h2 id="h-c">Cookies</h2><p>Millet-based &middot; crunchy or New York style</p></div></div>
+    <h3 class="kind">Crunchy</h3>
+    <div class="items" id="list-c"></div>
+    <h3 class="kind">New York style</h3>
+    <div class="items" id="list-n"></div>
   </section>
 
-  <section class="panel promise" aria-labelledby="promise-h">
-    <h2 id="promise-h">Kind to your body, generous on taste</h2>
-    <div class="promises">
-      <div class="pr"><svg width="20" height="20" aria-hidden="true"><use href="#i-oven"/></svg><p><b>Baked fresh</b>Every order is baked for you, never stocked on a shelf.</p></div>
-      <div class="pr"><svg width="20" height="20" aria-hidden="true"><use href="#i-wheat"/></svg><p><b>Better ingredients</b>Millets, jaggery, khand and couverture chocolate.</p></div>
-      <div class="pr"><svg width="20" height="20" aria-hidden="true"><use href="#i-leaf"/></svg><p><b>Nothing to hide</b>No maida, eggs, palm oil or preservatives.</p></div>
-      <div class="pr"><svg width="20" height="20" aria-hidden="true"><use href="#i-heart"/></svg><p><b>Taste comes first</b>If it isn&rsquo;t delicious, it doesn&rsquo;t leave our kitchen.</p></div>
+  <section class="sec" style="--sec-bg:var(--cranberry)" aria-labelledby="h-k">
+    <div class="sec-head"><div><h2 id="h-k">Cakes</h2><p>Millet-based</p></div></div>
+    <div class="items" id="list-k"></div>
+  </section>
+
+  <section class="checkout" id="checkout" aria-labelledby="h-co">
+    <h2 id="h-co">Your order</h2>
+    <div class="lines" id="lines"></div>
+    <div class="grand"><span>Total</span><b id="grand">₹0</b></div>
+    <p class="note" id="grandNote">Plus Porter delivery at actual cost. Pay by GPay once we confirm.</p>
+
+    <div class="field" id="dateField"><label class="lbl" for="date">Delivery or pickup date <span class="req" aria-hidden="true">*</span></label><select id="date" required aria-describedby="dateErr"></select><p class="err" id="dateErr">Please pick a date.</p></div>
+    <div class="chips" id="mode" role="group" aria-label="Delivery or pickup">
+      <button type="button" class="chip" data-mode="delivery" aria-pressed="true">Delivery<small>Porter, at actual cost</small></button>
+      <button type="button" class="chip" data-mode="pickup" aria-pressed="false">Free pickup<small>One Hiranandani Park</small></button>
     </div>
+    <div class="field" id="areaField"><label class="lbl" for="area">Delivery address <span class="req" aria-hidden="true">*</span></label><input id="area" required autocomplete="street-address" enterkeyhint="next" placeholder="Flat, building, area" aria-describedby="areaErr"><p class="err" id="areaErr">Please add your delivery address.</p></div>
+    <div class="field" id="nameField"><label class="lbl" for="name">Your name <span class="req" aria-hidden="true">*</span></label><input id="name" required autocomplete="name" autocapitalize="words" enterkeyhint="next" placeholder="So we know who&rsquo;s ordering" aria-describedby="nameErr"><p class="err" id="nameErr">Please add your name.</p></div>
+    <div class="field"><label class="lbl" for="notes">Special requests <span class="opt">(optional)</span></label><textarea id="notes" rows="3" placeholder="e.g. an allergy, less sweet, a gift message"></textarea></div>
+    <a class="wa not-ready" id="wa" href="#" target="_blank" rel="noopener"><svg width="20" height="20" aria-hidden="true"><use href="#i-wa"/></svg>Order on WhatsApp</a>
+    <p class="missing" id="missing" aria-live="polite"></p>
+  </section>
+
+  <section class="info" aria-labelledby="good">
+    <h2 id="good">How ordering works</h2>
+    <ul>
+      <li>Add what you like, pick a date and send us the order on WhatsApp.</li>
+      <li>Order at least 1 day ahead. Everything is baked fresh for you.</li>
+      <li>We confirm your order and delivery slot on WhatsApp.</li>
+      <li>Pay by GPay once we confirm.</li>
+      <li>Delivery by Porter at actual cost, or free pickup from One Hiranandani Park, Thane.</li>
+      <li>Our kitchen uses nuts. If you have an allergy, tell us when you order.</li>
+    </ul>
   </section>
 
   <section class="panel care" aria-labelledby="care-h">
@@ -238,10 +283,26 @@ a{-webkit-tap-highlight-color:transparent}
     </ul>
   </section>
 
+  <section class="panel story" aria-labelledby="story-h">
+    <h2 id="story-h">Our story</h2>
+    <p>A year ago, I was told to go off maida for health reasons. Giving up my favourite treats was hard, but finding good replacements was even harder. The gluten-free desserts in the market didn&rsquo;t taste good, and I was never sure what went into them or how fresh they really were.</p>
+    <p>So I started baking my own with jowar, ragi, besan, oats, buckwheat and almond flour, sweetened with jaggery and khand, and made with couverture chocolate. What began in my kitchen for my own health became The Kind Oven: treats I&rsquo;m happy to eat myself and proud to share with your family.</p>
+  </section>
+
+  <section class="panel promise" aria-labelledby="promise-h">
+    <h2 id="promise-h">Kind to your body, generous on taste</h2>
+    <div class="promises">
+      <div class="pr"><svg width="20" height="20" aria-hidden="true"><use href="#i-oven"/></svg><p><b>Baked fresh</b>Every order is baked for you, never stocked on a shelf.</p></div>
+      <div class="pr"><svg width="20" height="20" aria-hidden="true"><use href="#i-wheat"/></svg><p><b>Better ingredients</b>Millets, jaggery, khand and couverture chocolate.</p></div>
+      <div class="pr"><svg width="20" height="20" aria-hidden="true"><use href="#i-leaf"/></svg><p><b>Nothing to hide</b>No maida, eggs, palm oil or preservatives.</p></div>
+      <div class="pr"><svg width="20" height="20" aria-hidden="true"><use href="#i-heart"/></svg><p><b>Taste comes first</b>If it isn&rsquo;t delicious, it doesn&rsquo;t leave our kitchen.</p></div>
+    </div>
+    <p class="note"><b>Why couverture?</b> It&rsquo;s real chocolate made with cocoa butter. Unlike compound chocolate, it has no vegetable oil.</p>
+  </section>
+
   <section class="panel order" aria-labelledby="order-h">
-    <h2 id="order-h">Ready to order?</h2>
-    <p>Order at least a day ahead. Every box is baked fresh for you.</p>
-    <a class="cta" href="/festive/"><svg width="18" height="18" aria-hidden="true"><use href="#i-wa"/></svg>Order now</a>
+    <h2 id="order-h">Talk to us</h2>
+    <p>Questions about dates, gifts or anything else? We&rsquo;re happy to help.</p>
     <div class="contact">
       <a href="https://wa.me/919819062712" target="_blank" rel="noopener"><svg width="16" height="16" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp <strong>98190 62712</strong></a>
       <a href="https://www.instagram.com/thekindoven.in/" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>Instagram <strong>@thekindoven.in</strong></a>
@@ -251,6 +312,167 @@ a{-webkit-tap-highlight-color:transparent}
 
   <p class="foot">&copy; The Kind Oven &middot; Thane</p>
 </main>
+
+<div class="bar" id="bar" hidden>
+  <div class="bar-in">
+    <div class="tot"><b id="barCount"></b><span id="barTotal"></span></div>
+    <a href="#checkout" id="barGo">View order &rarr;</a>
+  </div>
+</div>
+
+<script>
+/* ---- Menu, prices and slots: edit here ---- */
+const PHONE = "919819062712";
+// full: shown under "Ingredients"; leave it "" until confirmed and no Ingredients link appears. nuts: shown beside that link when the name doesn't already say it.
+const BROWNIES = [
+  { id:"bwalnut", name:"Walnut", pack:"Pack of 4, 110g each", nuts:"", full:"Jowar, ragi, besan, jaggery, couverture chocolate, walnuts", price:600 },
+  { id:"bchoco", name:"Choco-chip", pack:"Pack of 4, 115g each", nuts:"", full:"Ragi, besan, oats, jaggery, couverture chocolate", price:650 },
+  { id:"bbuck", name:"Buckwheat Dry Fruit", pack:"Pack of 4, 110g each", nuts:"almonds, dry fruits", full:"Buckwheat (kuttu atta), almond flour, jaggery, couverture chocolate, dry fruits", price:700 },
+  { id:"bhazel", name:"Hazelnut", pack:"Pack of 4, 100g each", nuts:"", full:"", price:600 }
+];
+const CRUNCHY = [
+  { id:"crchoco", name:"Choco-chip", pack:"420g", nuts:"", full:"", price:600 },
+  { id:"crbutter", name:"Butter", pack:"320g", nuts:"", full:"", price:500 }
+];
+const NEWYORK = [
+  { id:"nyvanilla", name:"Vanilla Choco Chip", pack:"300g", nuts:"almonds", full:"Jowar, ragi, besan, almond flour, khand, couverture chocolate", price:500 },
+  { id:"nydouble", name:"Double Chocolate", pack:"300g", nuts:"almonds", full:"Jowar, ragi, besan, almond flour, khand, couverture chocolate, cocoa", price:500 },
+  { id:"nyorange", name:"Chocolate Orange", pack:"300g", nuts:"almonds", full:"Jowar, ragi, besan, almond flour, khand, couverture chocolate, orange zest, candied orange", price:500 }
+];
+const CAKES = [
+  { id:"kmarble", name:"Millet Marble Cake", pack:"500g", nuts:"", full:"", price:500 }
+];
+// Orders open from tomorrow until this date. Dates in FULL are shown as unavailable.
+const LAST_DATE = "2027-01-10";
+const FULL = [];   // e.g. ["2027-01-01"]
+/* ------------------------------------------- */
+
+const $ = s => document.querySelector(s);
+// Escape any text interpolated into markup, then mount via a parsed fragment (no innerHTML).
+const esc = v => String(v).replace(/[&<>"']/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const mount = (el, html) => el.replaceChildren(document.createRange().createContextualFragment(html));
+const rs = n => "₹" + Math.round(n).toLocaleString("en-IN");
+// key prefix -> [items, how each is named in the cart and WhatsApp message]
+const MENU = {
+  b:[BROWNIES, n=>`${n} Brownies`],
+  c:[CRUNCHY,  n=>`Crunchy ${n} Cookies`],
+  n:[NEWYORK,  n=>`New York Style ${n} Cookies`],
+  k:[CAKES,    n=>n]
+};
+
+const qty = {};          // key -> quantity. key = MENU prefix + ":" + item id
+// Keep the cart for this tab, so checking ingredients on the main menu doesn't empty it.
+try{ for(const [k,n] of Object.entries(JSON.parse(sessionStorage.getItem("cart"))||{})){ const [t,id]=k.split(":"); if(MENU[t]?.[0].some(x=>x.id===id) && n>0) qty[k]=n; } }catch(_){}
+let date = null, mode = "delivery", inCheckout = false;
+
+function info(key){
+  const [t,id] = key.split(":"), [items,title] = MENU[t], x = items.find(i=>i.id===id);
+  return { title:title(x.name), sub:x.pack, price:x.price };
+}
+
+const ctl = (key,name) => qty[key]
+  ? `<div class="step"><button type="button" data-dec="${key}" aria-label="Remove one ${name}">−</button><output aria-live="polite">${qty[key]}</output><button type="button" data-inc="${key}" aria-label="Add one more ${name}">+</button></div>`
+  : `<button type="button" class="add" data-inc="${key}" aria-label="Add ${name}">ADD</button>`;
+
+const details = x => x.full ? `<details><summary>${x.nuts?`Contains ${esc(x.nuts)} &middot; `:""}<u>Ingredients</u></summary><p>${esc(x.full)}</p></details>` : "";
+const row = (key,x) => `<div class="item"><div class="txt"><b><span class="veg" title="Eggless"></span>${esc(x.name)}</b><span class="cost">${rs(x.price)} <i>&middot; ${esc(x.pack.replace("Pack of 4, ",""))}</i></span>${details(x)}</div><div data-ctl="${key}"></div></div>`;
+// Built once; adding items only swaps the ADD / quantity control, so open ingredient lists stay open.
+function buildMenu(){ for(const t in MENU) mount($("#list-"+t), MENU[t][0].map(x=>row(t+":"+x.id,x)).join("")); }
+function renderMenu(){ document.querySelectorAll("[data-ctl]").forEach(el=>mount(el, ctl(el.dataset.ctl, esc(info(el.dataset.ctl).title)))); }
+
+function renderLines(){
+  const keys = Object.keys(qty).filter(k=>qty[k]>0);
+  mount($("#lines"), keys.length ? keys.map(k=>{ const i=info(k); return `<div class="item"><div class="txt"><b>${esc(i.title)}</b><small>${esc(i.sub)} &middot; ${rs(i.price)} each</small></div>${ctl(k,esc(i.title))}<span class="price">${rs(i.price*qty[k])}</span></div>`; }).join("")
+    : `<p class="empty">Tap ADD on anything above to start.</p>`);
+  const n = keys.reduce((s,k)=>s+qty[k],0), t = keys.reduce((s,k)=>s+info(k).price*qty[k],0);
+  $("#grand").textContent = rs(t);
+  $("#grandNote").textContent = mode==="delivery" ? "Plus Porter delivery at actual cost. Pay by GPay once we confirm." : "Free pickup from One Hiranandani Park, Thane. Pay by GPay once we confirm.";
+  $("#bar").hidden = n===0 || inCheckout;
+  $("#barCount").textContent = `${n} item${n>1?"s":""} added`;
+  $("#barTotal").textContent = rs(t) + (mode==="delivery" ? " + delivery" : "");
+  const P = problems(n), ready = !P.length, wa = $("#wa");
+  $("#missing").textContent = ready ? "" : "Still needed: " + P.map(p=>p.label).join(", ") + ".";
+  $("#missing").classList.toggle("show", tried && !ready);
+  wa.classList.toggle("not-ready", !ready);
+  wa.href = ready ? `https://wa.me/${PHONE}?text=${encodeURIComponent(message(keys,t))}` : "#";
+  showErrors(P);
+}
+
+/* Validation: required = at least one item, a date, a name, and an address when delivering. Notes are optional. */
+const touched = new Set(); let tried = false;
+function problems(n){
+  const P = [];
+  if(!n) P.push({id:"lines", label:"an item"});
+  if(!date) P.push({id:"date", label:"a date"});
+  if(mode==="delivery" && !$("#area").value.trim()) P.push({id:"area", label:"your address"});
+  if(!$("#name").value.trim()) P.push({id:"name", label:"your name"});
+  return P;
+}
+function showErrors(P){
+  const bad = new Set(P.map(p=>p.id));
+  ["date","area","name"].forEach(id=>{
+    const on = bad.has(id) && (tried || touched.has(id));
+    $("#"+id+"Field").classList.toggle("invalid", on);
+    $("#"+id).setAttribute("aria-invalid", on);
+  });
+  $("#lines").classList.toggle("invalid", tried && bad.has("lines"));
+}
+
+function message(keys,t){
+  const dt = new Date(date+"T12:00:00").toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long"});
+  const nm = $("#name").value.trim();
+  const L = [`Hi Kind Oven! This is ${nm}. I'd like to order:`,""];
+  keys.forEach((k,i)=>{ const x=info(k); L.push(`${i+1}. ${qty[k]} × ${x.title} (${x.sub}) – ${rs(x.price*qty[k])}`); });
+  L.push("",`Total: ${rs(t)}${mode==="delivery"?" + Porter delivery":""}`,`Date: ${dt}`);
+  L.push(mode==="pickup" ? "Pickup from One Hiranandani Park" : `Deliver to: ${$("#area").value.trim()}`);
+  const notes = $("#notes").value.trim(); if(notes) L.push("",`Special requests: ${notes}`);
+  return L.join("\n");
+}
+
+const iso = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+function renderDates(){
+  const opts = [];
+  const d = new Date(); d.setHours(12,0,0,0); d.setDate(d.getDate()+1);
+  const end = new Date(LAST_DATE+"T12:00:00");
+  for(; d<=end; d.setDate(d.getDate()+1)){
+    const v = iso(d), full = FULL.includes(v);
+    const label = d.toLocaleDateString("en-IN",{weekday:"short",day:"numeric",month:"short"}) + (full?" (unavailable)":"");
+    opts.push(`<option value="${v}" ${full?"disabled":""} ${date===v?"selected":""}>${label}</option>`);
+  }
+  opts.unshift(opts.length ? `<option value="">Choose a date</option>` : `<option value="">No dates open. WhatsApp us to check</option>`);
+  mount($("#date"), opts.join(""));
+}
+
+function render(){ try{ sessionStorage.setItem("cart", JSON.stringify(qty)); }catch(_){} renderMenu(); renderLines(); }
+
+document.addEventListener("click", e=>{
+  const t = e.target.closest("button"); if(!t || t.disabled) return;
+  const k = t.dataset.inc || t.dataset.dec, area = t.closest("#lines") ? "#lines" : ".sec";
+  if(t.dataset.inc){ const k=t.dataset.inc; qty[k]=(qty[k]||0)+1; render(); }
+  if(t.dataset.dec){ const k=t.dataset.dec; qty[k]=Math.max(0,(qty[k]||0)-1); if(!qty[k]) delete qty[k]; render(); }
+  if(k){ const same = t.dataset.inc ? "inc" : "dec"; (document.querySelector(`${area} [data-${same}="${k}"]`) || document.querySelector(`${area} [data-inc="${k}"]`))?.focus({preventScroll:true}); }
+  if(t.dataset.mode){
+    mode=t.dataset.mode;
+    document.querySelectorAll("[data-mode]").forEach(b=>b.setAttribute("aria-pressed", b.dataset.mode===mode));
+    $("#areaField").hidden = mode==="pickup"; renderLines();
+  }
+});
+$("#barGo").addEventListener("click", e=>{ e.preventDefault(); $("#checkout").scrollIntoView({behavior:"smooth",block:"start"}); });
+["area","name","notes"].forEach(id=>$("#"+id).addEventListener("input",renderLines));
+["area","name","date"].forEach(id=>$("#"+id).addEventListener("blur",()=>{ touched.add(id); renderLines(); }));
+$("#date").addEventListener("change",e=>{ date = e.target.value || null; touched.add("date"); renderLines(); });
+$("#wa").addEventListener("click", e=>{
+  const n = Object.values(qty).reduce((s,q)=>s+q,0), P = problems(n);
+  if(!P.length) return;               // valid: let the WhatsApp link open
+  e.preventDefault(); tried = true; renderLines();
+  const first = P[0].id, el = first==="lines" ? $("#list-b") : $("#"+first);
+  el.scrollIntoView({behavior:"smooth", block:"center"});
+  if(first!=="lines") setTimeout(()=>el.focus({preventScroll:true}), 350);
+});
+
+try{ new IntersectionObserver(es=>{ inCheckout = es[0].isIntersecting; renderLines(); },{rootMargin:"0px 0px -40% 0px"}).observe($("#checkout")); }catch(_){}
+buildMenu(); renderDates(); render();
+</script>
 
 </body>
 </html>
