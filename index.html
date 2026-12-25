@@ -33,6 +33,8 @@
   --mint:#e6f0ea;
   --blush:#fae8e6;
   --champagne:#f8efd9;
+  --pad:16px;      /* side padding inside every card */
+  --radius:20px;   /* corners of every card */
   --emerald:#17503f;
   --on-dark:#fff8f0;
   --gold:#a8741a;
@@ -47,57 +49,59 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
 [hidden]{display:none!important}
-h1,h2,h3{font-family:var(--display);font-weight:400;margin:0;text-wrap:balance}
+h1,h2,h3{font-family:var(--display);font-weight:400;margin:0;line-height:1.2;text-wrap:balance}
 p{margin:0}
 button,a{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
-.page{max-width:600px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-top:max(14px,env(safe-area-inset-top,0px));padding-bottom:110px;display:flex;flex-direction:column;gap:16px}
+.page{max-width:600px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-top:max(14px,env(safe-area-inset-top,0px));padding-bottom:calc(28px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:16px}
+.page:has(+ .bar:not([hidden])){padding-bottom:calc(100px + env(safe-area-inset-bottom,0px))}
 
 /* hero */
-.hero{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;background:var(--emerald) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56'%3E%3Cpath d='M28 18v20M19.3 23l17.4 10M36.7 23l-17.4 10' stroke='%23fff' stroke-opacity='.07' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");border-radius:20px;padding:46px 18px 20px;color:var(--on-dark);overflow:hidden;box-shadow:0 12px 30px rgba(23,80,63,.18)}
+.hero{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;background:var(--emerald) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56'%3E%3Cpath d='M28 18v20M19.3 23l17.4 10M36.7 23l-17.4 10' stroke='%23fff' stroke-opacity='.07' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");border-radius:var(--radius);padding:48px var(--pad) 22px;color:var(--on-dark);overflow:hidden;box-shadow:0 12px 30px rgba(23,80,63,.18)}
 /* string lights; ::after is the glow on alternate bulbs */
 .hero::before,.hero::after{content:"";position:absolute;left:0;right:0;top:0;height:38px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='38' viewBox='0 0 120 38'%3E%3Cpath d='M0 5Q30 23 60 5Q90 23 120 5' fill='none' stroke='%230f3a2d' stroke-width='2.5'/%3E%3Cg transform='translate(12 11) rotate(8)'%3E%3Crect x='-2' y='-2' width='4' height='4' rx='1' fill='%23c9a45c'/%3E%3Cpath d='M0 2c4 2 4.5 7 0 11-4.5-4-4-9 0-11z' fill='%23e0475a'/%3E%3C/g%3E%3Cg transform='translate(30 15) rotate(0)'%3E%3Crect x='-2' y='-2' width='4' height='4' rx='1' fill='%23c9a45c'/%3E%3Cpath d='M0 2c4 2 4.5 7 0 11-4.5-4-4-9 0-11z' fill='%23f6c65b'/%3E%3C/g%3E%3Cg transform='translate(48 11) rotate(-8)'%3E%3Crect x='-2' y='-2' width='4' height='4' rx='1' fill='%23c9a45c'/%3E%3Cpath d='M0 2c4 2 4.5 7 0 11-4.5-4-4-9 0-11z' fill='%23fff3dc'/%3E%3C/g%3E%3Cg transform='translate(72 11) rotate(8)'%3E%3Crect x='-2' y='-2' width='4' height='4' rx='1' fill='%23c9a45c'/%3E%3Cpath d='M0 2c4 2 4.5 7 0 11-4.5-4-4-9 0-11z' fill='%23f6c65b'/%3E%3C/g%3E%3Cg transform='translate(90 15) rotate(0)'%3E%3Crect x='-2' y='-2' width='4' height='4' rx='1' fill='%23c9a45c'/%3E%3Cpath d='M0 2c4 2 4.5 7 0 11-4.5-4-4-9 0-11z' fill='%23e0475a'/%3E%3C/g%3E%3Cg transform='translate(108 11) rotate(-8)'%3E%3Crect x='-2' y='-2' width='4' height='4' rx='1' fill='%23c9a45c'/%3E%3Cpath d='M0 2c4 2 4.5 7 0 11-4.5-4-4-9 0-11z' fill='%238fd0ae'/%3E%3C/g%3E%3C/svg%3E") repeat-x center top / 120px 38px}
 .hero::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='38' viewBox='0 0 120 38'%3E%3Ccircle cx='12' cy='18' r='9' fill='%23e0475a' fill-opacity='.35'/%3E%3Ccircle cx='48' cy='18' r='9' fill='%23fff3dc' fill-opacity='.35'/%3E%3Ccircle cx='90' cy='22' r='9' fill='%23e0475a' fill-opacity='.35'/%3E%3C/svg%3E")}
 .hero>*{position:relative}
 /* snow: edges only, so no specks behind the text; one 160px tile, drifting down by exactly one tile so the loop is seamless */
-.hero>.snow{position:absolute;inset:-160px 0 0;pointer-events:none;opacity:.5;-webkit-mask-image:linear-gradient(90deg,#000,transparent 14%,transparent 86%,#000);mask-image:linear-gradient(90deg,#000,transparent 14%,transparent 86%,#000);background:radial-gradient(circle at 14px 30px,#fff 1.6px,transparent 2.2px),radial-gradient(circle at 34px 100px,#fff 1.2px,transparent 1.8px);background-size:50% 160px}
+.hero>.snow{position:absolute;inset:-160px 0 0;pointer-events:none;opacity:.45;background:radial-gradient(circle at 12px 30px,#fff 1.6px,transparent 2.2px) left top,radial-gradient(circle at 7px 104px,#fff 1.2px,transparent 1.8px) left top,radial-gradient(circle at 28px 66px,#fff 1.6px,transparent 2.2px) right top,radial-gradient(circle at 33px 138px,#fff 1.2px,transparent 1.8px) right top;background-size:40px 160px;background-repeat:repeat-y}
 .logo{width:96px;height:auto;filter:drop-shadow(0 4px 10px rgba(0,0,0,.25))}
 .hero h1{font-size:clamp(1.65rem,7.2vw,2.1rem);line-height:1.1}
 .hero h1 em{font-style:normal;color:var(--gold-bright)}
-.hero .lede{color:rgba(255,251,246,.88);font-size:.95rem;max-width:32ch}
+.hero .lede{color:rgba(255,251,246,.88);font-size:.95rem;max-width:44ch;text-wrap:balance}
 .trims{display:flex;justify-content:center;align-items:flex-end;gap:12px}
 .trims svg{display:block}
 @media (prefers-reduced-motion:no-preference){.snow{animation:snow 14s linear infinite}.hero::after{animation:twinkle 1.8s ease-in-out infinite alternate}.sway{transform-origin:12px 0;animation:sway 2.4s ease-in-out infinite alternate}}
 @keyframes snow{to{transform:translateY(160px)}}
 @keyframes twinkle{from{opacity:.15}to{opacity:1}}
 @keyframes sway{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
-.points{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:4px 0 0;padding:0;list-style:none}
+.points{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:4px 0;padding:0;max-width:350px;list-style:none}
 .points li{display:inline-flex;align-items:center;gap:6px;background:rgba(255,248,240,.1);border-radius:999px;padding:5px 11px 5px 8px;font-weight:700;font-size:.8rem;line-height:1.2}
 .points svg{color:var(--gold-bright);flex:none}
 
 /* menu sections */
-.sec{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
-.sec-head{display:flex;align-items:center;gap:12px;padding:12px 14px;background:var(--sec-bg);color:var(--on-dark)}
+.sec{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.sec-head{display:flex;align-items:center;gap:12px;padding:12px calc(var(--pad) - 1px);background:var(--sec-bg);color:var(--on-dark)}
 .sec-head img{width:48px;height:48px;border-radius:10px;object-fit:cover;flex:none}
 .sec-head div{min-width:0}
 .sec-head h2{font-size:1.18rem;line-height:1.15}
-.sec-head h2::after{content:"";display:block;width:26px;height:2px;border-radius:3px;margin-top:3px;background:var(--gold-bright)}
+.sec-head h2::after{content:"";display:block;width:26px;height:2px;border-radius:3px;margin:4px 0 5px;background:var(--gold-bright)}
 .sec-head p{font-size:.8rem;opacity:.9;font-weight:600}
-.items{padding:0 14px}
-.kind{font-size:1.02rem;color:var(--emerald);padding:12px 14px 0}
+.items{padding:0 calc(var(--pad) - 1px)}
+.kind{font-size:1.02rem;color:var(--emerald);padding:14px calc(var(--pad) - 1px) 0}
 .items + .kind{border-top:1px solid var(--line)}
-.item{display:flex;align-items:center;gap:10px;padding-block:11px;border-top:1px dashed var(--line)}
+.item{display:flex;align-items:center;gap:12px;padding-block:13px;border-top:1px dashed var(--line)}
 .items .item:first-child,.lines .item:first-child{border-top:0}
 .item .txt{flex:1;min-width:0}
 .item b{display:flex;align-items:center;gap:7px;font-size:.95rem;line-height:1.3}
 .item small{display:block;font-size:.78rem;color:var(--muted);line-height:1.4;margin-top:1px}
 .item .cost{display:block;font-weight:800;font-size:.92rem;margin-top:1px;font-variant-numeric:tabular-nums}
 .item .cost i{font-style:normal;font-weight:600;font-size:.8rem;color:var(--muted)}
-.item summary{display:inline-block;list-style:none;cursor:pointer;padding:5px 0;font-size:.8rem;line-height:1.4;color:var(--muted)}
+.sec .item{align-items:flex-start}   /* ADD stays put when ingredients open */
+.item summary{display:flex;flex-wrap:wrap;gap:0 8px;width:fit-content;list-style:none;cursor:pointer;padding:6px 0;margin-bottom:-6px;font-size:.8rem;line-height:1.4;color:var(--muted)}
 .item summary::-webkit-details-marker{display:none}
 .item summary u{font-weight:700;color:var(--emerald);text-underline-offset:3px;white-space:nowrap}
 .item summary u::after{content:" +"}
 .item [open] summary u::after{content:" \2212"}
-.item details p{font-size:.82rem;line-height:1.5;color:var(--muted);padding-bottom:4px}
+.item details p{font-size:.82rem;line-height:1.5;color:var(--muted);padding-top:8px}
 .veg{width:12px;height:12px;border:1.5px solid var(--veg);border-radius:2px;display:inline-grid;place-items:center;flex:none}
 .veg::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--veg)}
 
@@ -108,13 +112,13 @@ button,a{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .step output{font-weight:800;font-variant-numeric:tabular-nums}
 
 /* checkout */
-.checkout{background:var(--mint);border-radius:18px;padding:18px 14px;display:flex;flex-direction:column;gap:14px;scroll-margin-top:12px}
-.checkout h2{font-size:1.25rem}
+.checkout{background:var(--mint);border-radius:var(--radius);padding:20px var(--pad);display:flex;flex-direction:column;gap:14px;scroll-margin-top:12px}
+.checkout h2{font-size:1.35rem}
 .lines{background:var(--card);border-radius:14px;padding:2px 12px}
 .lines .item b{font-size:.88rem;font-weight:700}
 .price{font-weight:800;font-variant-numeric:tabular-nums;min-width:58px;text-align:right;flex:none;font-size:.92rem}
 .empty{padding:16px 0;text-align:center;color:var(--muted);font-size:.9rem}
-.grand{display:flex;justify-content:space-between;align-items:baseline;padding:8px 4px 0;border-top:1.5px dashed rgba(23,80,63,.25)}
+.grand{display:flex;justify-content:space-between;align-items:baseline;padding:12px 0 0;border-top:1.5px dashed rgba(23,80,63,.25)}
 .grand span{font-weight:800}
 .grand b{font-family:var(--display);font-weight:400;font-size:1.35rem;font-variant-numeric:tabular-nums}
 .note{font-size:.84rem;color:var(--muted)}
@@ -142,13 +146,13 @@ button,a{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .lines.invalid{outline:2px solid var(--cranberry);outline-offset:2px}
 .field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:var(--emerald);box-shadow:0 0 0 3px rgba(23,80,63,.15)}
 
-.info{border:1.5px solid var(--line);border-radius:22px;padding:22px 18px;display:flex;flex-direction:column;gap:10px}
+.info{border:1.5px solid var(--line);border-radius:var(--radius);padding:19px calc(var(--pad) - 1.5px);display:flex;flex-direction:column;gap:12px}
 .info h2{font-size:1.35rem}
-.info ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;font-size:.88rem}
+.info ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:8px;font-size:.92rem;line-height:1.5}
 
 
 /* photos, story, promise, storage, contact */
-.panel{border-radius:22px;padding:22px 18px;display:flex;flex-direction:column;gap:14px}
+.panel{border-radius:var(--radius);padding:20px var(--pad);display:flex;flex-direction:column;gap:14px}
 .strip{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;width:100%}
 .strip img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:14px}
 .story{background:var(--blush)}
@@ -160,14 +164,15 @@ button,a{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .pr{display:flex;gap:9px;align-items:flex-start}
 .pr svg{flex:none;color:var(--emerald);margin-top:3px}
 .pr p{font-size:.88rem;line-height:1.5;color:var(--muted);min-width:0}
+.why{padding-top:14px;border-top:1px dashed rgba(74,42,32,.2)}
 .pr b{display:block;color:var(--ink);font-size:.95rem}
-.care{border:1.5px solid var(--line);gap:12px}
+.care{border:1.5px solid var(--line);gap:12px;padding:19px calc(var(--pad) - 1.5px)}
 .care h2{font-size:1.35rem}
-.care ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px;font-size:.92rem}
+.care ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:.92rem;line-height:1.5}
 .care li{display:flex;gap:10px;align-items:flex-start}
 .care li svg{flex:none;color:var(--gold);margin-top:4px}
-.order{background:var(--cranberry);color:var(--on-dark);align-items:center;text-align:center;gap:14px;padding:28px 18px}
-.order h2{font-size:1.6rem}
+.order{background:var(--cranberry);color:var(--on-dark);align-items:center;text-align:center;gap:14px;padding:24px var(--pad)}
+.order h2{font-size:1.35rem}
 .order p{color:#f3ded9;font-size:.92rem;max-width:34ch}
 .contact{display:flex;flex-direction:column;align-items:center;gap:8px;font-size:.92rem}
 .contact a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;gap:8px;min-height:40px}
@@ -297,7 +302,7 @@ button,a{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
       <div class="pr"><svg width="20" height="20" aria-hidden="true"><use href="#i-leaf"/></svg><p><b>Nothing to hide</b>No maida, eggs, palm oil or preservatives.</p></div>
       <div class="pr"><svg width="20" height="20" aria-hidden="true"><use href="#i-heart"/></svg><p><b>Taste comes first</b>If it isn&rsquo;t delicious, it doesn&rsquo;t leave our kitchen.</p></div>
     </div>
-    <p class="note"><b>Why couverture?</b> It&rsquo;s real chocolate made with cocoa butter. Unlike compound chocolate, it has no vegetable oil.</p>
+    <p class="note why"><b>Why couverture?</b> It&rsquo;s real chocolate made with cocoa butter. Unlike compound chocolate, it has no vegetable oil.</p>
   </section>
 
   <section class="panel order" aria-labelledby="order-h">
@@ -374,7 +379,7 @@ const ctl = (key,name) => qty[key]
   ? `<div class="step"><button type="button" data-dec="${key}" aria-label="Remove one ${name}">−</button><output aria-live="polite">${qty[key]}</output><button type="button" data-inc="${key}" aria-label="Add one more ${name}">+</button></div>`
   : `<button type="button" class="add" data-inc="${key}" aria-label="Add ${name}">ADD</button>`;
 
-const details = x => x.full ? `<details><summary>${x.nuts?`Contains ${esc(x.nuts)} &middot; `:""}<u>Ingredients</u></summary><p>${esc(x.full)}</p></details>` : "";
+const details = x => x.full ? `<details><summary>${x.nuts?`<span>Contains ${esc(x.nuts)}</span>`:""}<u>Ingredients</u></summary><p>${esc(x.full)}</p></details>` : "";
 const row = (key,x) => `<div class="item"><div class="txt"><b><span class="veg" title="Eggless"></span>${esc(x.name)}</b><span class="cost">${rs(x.price)} <i>&middot; ${esc(x.pack.replace("Pack of 4, ",""))}</i></span>${details(x)}</div><div data-ctl="${key}"></div></div>`;
 // Built once; adding items only swaps the ADD / quantity control, so open ingredient lists stay open.
 function buildMenu(){ for(const t in MENU) mount($("#list-"+t), MENU[t][0].map(x=>row(t+":"+x.id,x)).join("")); }
@@ -382,7 +387,7 @@ function renderMenu(){ document.querySelectorAll("[data-ctl]").forEach(el=>mount
 
 function renderLines(){
   const keys = Object.keys(qty).filter(k=>qty[k]>0);
-  mount($("#lines"), keys.length ? keys.map(k=>{ const i=info(k); return `<div class="item"><div class="txt"><b>${esc(i.title)}</b><small>${esc(i.sub)} &middot; ${rs(i.price)} each</small></div>${ctl(k,esc(i.title))}<span class="price">${rs(i.price*qty[k])}</span></div>`; }).join("")
+  mount($("#lines"), keys.length ? keys.map(k=>{ const i=info(k); return `<div class="item"><div class="txt"><b>${esc(i.title)}</b><small>${esc(i.sub)}${qty[k]>1?` &middot; ${rs(i.price)} each`:""}</small></div>${ctl(k,esc(i.title))}<span class="price">${rs(i.price*qty[k])}</span></div>`; }).join("")
     : `<p class="empty">Tap ADD on anything above to start.</p>`);
   const n = keys.reduce((s,k)=>s+qty[k],0), t = keys.reduce((s,k)=>s+info(k).price*qty[k],0);
   $("#grand").textContent = rs(t);
